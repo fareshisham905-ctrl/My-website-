@@ -1,0 +1,90 @@
+body {
+  background-color: #111;
+  font-family: Arial, Sans-Serif;
+  font-weight: bold;
+}
+h1 {
+  color: #1d4ecd;
+  font-size: 36px;
+  text-align: center;
+}
+h2,
+h3{
+  color: white;
+  font-size: 20px;
+}
+p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: white;
+}
+form {
+  color: white;
+}
+button {
+  background-color: #1d4ecd;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background-color: #153eaa;
+}
+a {
+  color: #1d4ed8;
+  text-decoration: none;
+}
+a:hover {
+  color: #111827;
+}
+h1,
+h2,
+h3,
+p {
+  margin-bottom: 12px;
+}
+button {
+  margin-bottom: 16px;
+}
+form {
+  margin-top: 24px;
+}
+#hero {
+  background-color: gray;
+  padding: 32px;
+  border-radius: 12px;
+}
+.highlight {
+  color: #1d4ecd;
+}
+.high {
+  color: #111;
+}
+.card {
+  background-color: #111;
+  padding: 32px;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 6px;
+}
+input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+}
+input:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  background-color: #eef4ff;
+}
+
